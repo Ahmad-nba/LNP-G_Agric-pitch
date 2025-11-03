@@ -1,6 +1,7 @@
 import HeroCarousel from "@/features/components/carousel";
 import Footer from "@/features/components/footer";
 import NavBar from "@/features/components/navbar";
+import Partners from "@/features/components/patners";
 import ProblemSection from "@/features/components/problemSection";
 import SolutionSection from "@/features/components/solutionSection";
 import Tagline from "@/features/components/tagline";
@@ -22,6 +23,7 @@ export default function Home() {
       </main>
       <footer>
         <MeetTheTeam />
+        <Partners />
         <Footer />
       </footer>
     </>

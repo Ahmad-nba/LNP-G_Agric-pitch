@@ -7,7 +7,7 @@ export default function StoryCard({ title, description, imageSrc, altText }: Sto
   return (
     <div className="flex flex-col items-center bg-coffe rounded-lg shadow-lg overflow-hidden hover:scale-105 transition-transform duration-300">
       {/* Image */}
-      <div className="relative w-full h-48 md:h-56 lg:h-64">
+      <div className="relative w-full h-48 md:h-56 lg:h-64"> 
         <Image
           src={imageSrc}
           alt={altText || title}

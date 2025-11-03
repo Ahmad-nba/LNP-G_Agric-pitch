@@ -20,7 +20,7 @@ const teamMembers = [
     imageSrc: member2,
   },
   {
-    name: 'Omiat Aaron E',
+    name: 'Omiat Aaron Engwenyu',
     program: 'BSc Agribusiness',
     college: 'Makerere University, CAES',
     role: 'Domain Expertise',
